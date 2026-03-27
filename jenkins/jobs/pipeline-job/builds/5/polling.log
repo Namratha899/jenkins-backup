@@ -1,0 +1,24 @@
+Started on Mar 26, 2026, 1:34:00 PM
+Using strategy: Default
+[poll] Last Built Revision: Revision 83c94a07e15ebe0032068a7b4be7bc71bb528722 (refs/remotes/origin/main)
+Selected Git installation does not exist. Using Default
+The recommended git tool is: NONE
+using credential Namratha github
+ > git --version # timeout=10
+ > git --version # 'git version 2.43.0'
+using GIT_ASKPASS to set credentials 
+ > git ls-remote -h -- https://github.com/Namratha899/central-repo.git # timeout=10
+Found 1 remote heads on https://github.com/Namratha899/central-repo.git
+[poll] Latest remote head revision on refs/heads/main is: 345ec6bc55adedfa90490f3c939ef6b29da7b138
+Using strategy: Default
+[poll] Last Built Revision: Revision 83c94a07e15ebe0032068a7b4be7bc71bb528722 (refs/remotes/origin/main)
+Selected Git installation does not exist. Using Default
+The recommended git tool is: NONE
+No credentials specified
+ > git --version # timeout=10
+ > git --version # 'git version 2.43.0'
+ > git ls-remote -h -- https://github.com/Namratha899/central-repo.git # timeout=10
+Found 1 remote heads on https://github.com/Namratha899/central-repo.git
+[poll] Latest remote head revision on refs/heads/main is: 345ec6bc55adedfa90490f3c939ef6b29da7b138
+Done. Took 0.34 sec
+Changes found

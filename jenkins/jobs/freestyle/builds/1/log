@@ -1,0 +1,13 @@
+Started by user [8mha:////4BB1smOwaEoSr/qfB+l0mK/aZO7BMrbP3lCzuMERu00CAAAAmR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAz2EgZe/dLi1CL9vMTcosSSRAAtaMorwgAAAA==[0mnamrata
+Running as SYSTEM
+Building on the built-in node in workspace /var/lib/jenkins/workspace/freestyle
+New run name is '#1'
+New run description is 'freestyle'
+[freestyle] $ /bin/sh -xe /tmp/jenkins88747218122704852.sh
++ sh echo  This is a freestyle job
+sh: 0: cannot open echo: No such file
+Build step 'Execute shell' marked build as failure
+New run name is '#1'
+New run description is 'freestyle'
+Archiving artifacts
+Finished: FAILURE

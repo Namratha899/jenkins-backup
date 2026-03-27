@@ -1,0 +1,14 @@
+Started by user [8mha:////4BB1smOwaEoSr/qfB+l0mK/aZO7BMrbP3lCzuMERu00CAAAAmR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAz2EgZe/dLi1CL9vMTcosSSRAAtaMorwgAAAA==[0mnamrata
+Running as SYSTEM
+Building on the built-in node in workspace /var/lib/jenkins/workspace/freestyle
+New run name is '#3'
+New run description is 'freestyle'
+[freestyle] $ /bin/sh -xe /tmp/jenkins4030577156549257165.sh
++ echo  This is a freestyle job
+ This is a freestyle job
+New run name is '#3'
+New run description is 'freestyle'
+ERROR: Step ‘Archive the artifacts’ failed: No artifacts are configured for archiving.
+You probably forgot to set the file pattern, so please go back to the configuration and specify it.
+If you really did mean to archive all the files in the workspace, please specify "**"
+Finished: FAILURE

@@ -1,0 +1,10 @@
+commit 345ec6bc55adedfa90490f3c939ef6b29da7b138
+tree b5dada1781634a49cb570efe52d3a5b7198603cf
+parent 83c94a07e15ebe0032068a7b4be7bc71bb528722
+author EC2 Default User <ec2-user@ip-172-31-27-100.ec2.internal> 2026-03-26 13:32:19 +0000
+committer EC2 Default User <ec2-user@ip-172-31-27-100.ec2.internal> 2026-03-26 13:32:19 +0000
+
+    Repo added with params
+
+
+:100644 100644 608937106c8e52528914e6eca4b98d7ba746320b 4aaf382ada9f18edb182df3ab074be938c850261 M	Jenkinsfile
